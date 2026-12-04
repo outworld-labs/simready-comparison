@@ -40,11 +40,6 @@ Mass and colliders are in the table because they are the basics. Both libraries 
 This is a read of the files, not a simulation. It tells you what each object declares, and it does not measure
 sim-to-real transfer directly.
 
-NVIDIA is level or ahead in a few places and it would be unfair to leave that out. About 77% of their collision
-shapes are SDF meshes of the object's actual surface, which follow the shape more closely than the fitted primitives
-a lot of our objects use. Mass is authored on nearly everything in both libraries. In an older grasp-and-lift test on
-samples the two came out about even (51 of 55 for theirs, 54 of 59 for ours).
-
 Our 326 cables, ropes and hoses are capsule chains on six-axis joints. They bend, but they have no deformable schema
 and no revolute or prismatic joints, so they don't show up in the deformable row or the jointed rows.
 
