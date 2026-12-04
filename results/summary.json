@@ -1,0 +1,42 @@
+{
+ "ours": {
+  "objects": 5050,
+  "jointed": 2814,
+  "jointed_with_root": 2814,
+  "jointed_every_joint_resists": 2814,
+  "jointed_with_limited_joint": 2711,
+  "limited_every_limited_joint_resists": 2711,
+  "jointed_no_gap": 2814,
+  "moving_joints": 22704,
+  "moving_joints_with_drive": 22704,
+  "moving_joints_that_resist": 22704,
+  "bodies": 28331,
+  "bodies_with_mass": 28331,
+  "bodies_without_collider": 0,
+  "objects_with_deformable_schema": 196
+ },
+ "nvidia": {
+  "objects": 2677,
+  "jointed": 681,
+  "jointed_with_root": 115,
+  "jointed_every_joint_resists": 172,
+  "jointed_with_limited_joint": 559,
+  "limited_every_limited_joint_resists": 203,
+  "jointed_no_gap": 41,
+  "moving_joints": 6958,
+  "moving_joints_with_drive": 2159,
+  "moving_joints_that_resist": 2299,
+  "bodies": 10982,
+  "bodies_with_mass": 10977,
+  "bodies_without_collider": 3,
+  "objects_with_deformable_schema": 0
+ },
+ "ours_read_errors": 0,
+ "nvidia_read_errors": 0,
+ "ours_kinds": {
+  "rigid": 1714,
+  "jointed": 2814,
+  "soft": 196,
+  "jointed-chain": 326
+ }
+}
