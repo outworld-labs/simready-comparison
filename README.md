@@ -1,4 +1,4 @@
-# simready-comparison
+# Benchmarking simulation-ready assets
 
 We read every object in our asset library (Outworld Open Assets, 5,050 objects) and every object in NVIDIA's public
 SimReady dataset (2,677 objects) with the same script, and counted what each USD file says about its physics.
